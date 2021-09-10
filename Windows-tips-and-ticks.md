@@ -11,3 +11,6 @@ Find PID of an application:
 Find the application name by PID:
 
 `tasklist | findstr 4012`
+
+Kill that application:
+`taskkill /F /PID 4012`
