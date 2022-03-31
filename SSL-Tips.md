@@ -1,6 +1,6 @@
 Commands run within WSL
 
-### Generating a private key with/without a password.
+## ### Generating a private key with/without a password.
 openssl genrsa -out mykey.pem 2048          #private key without a password
 openssl genrsa -aes256 -out mykey.pem 2048  #private key with a password
 
@@ -9,7 +9,7 @@ Try decrypting the key with OpenSSL by running: `openssl rsa -in MyKeyfile.key` 
 
 Source: https://support.citrix.com/article/CTX120363#:~:text=Try%20decrypting%20the%20key%20with,see%20the%20decrypted%20key%20file.
 
-### Generating CSR
+## Generating CSR
 
 `openssl req -new -out myapplication.csr -key mykey.pem -config openssl.conf`
 
