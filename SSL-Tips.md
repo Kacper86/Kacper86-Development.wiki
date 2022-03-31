@@ -1,6 +1,6 @@
-Commands run within WSL
+**Commands run within WSL**
 
-## ### Generating a private key with/without a password.
+## Generating a private key with/without a password.
 openssl genrsa -out mykey.pem 2048          #private key without a password
 openssl genrsa -aes256 -out mykey.pem 2048  #private key with a password
 
