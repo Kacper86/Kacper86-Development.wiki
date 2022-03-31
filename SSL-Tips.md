@@ -13,6 +13,7 @@ Source: https://support.citrix.com/article/CTX120363#:~:text=Try%20decrypting%20
 
 `openssl req -new -out myapplication.csr -key mykey.pem -config openssl.conf`
 
+The content of `openssl.conf` file:
 ```
 [req]
 default_bits = 2048
