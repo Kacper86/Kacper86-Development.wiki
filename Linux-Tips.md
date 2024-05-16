@@ -6,6 +6,7 @@ More info: [ls command](https://futurestud.io/tutorials/ubuntu-debian-sort-ls-by
 ### What application is using selected port?
 
 The best tool for that would be:
-lsof -i :51005
+
+`lsof -i :51005`
 
 As netstat will often not find what is using the port...
