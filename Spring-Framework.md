@@ -1,4 +1,4 @@
-Spring Boot BOM vs Cloud BOM# 
+# Spring Boot BOM vs Cloud BOM
 
 https://spring.io/projects/spring-cloud
 
