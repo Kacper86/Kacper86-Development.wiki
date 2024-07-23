@@ -16,5 +16,3 @@ Table 1. Release train Spring Boot compatibility (see [here](https://github.com/
 
 
 
-
-
