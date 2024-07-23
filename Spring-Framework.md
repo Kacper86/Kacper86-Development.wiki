@@ -8,13 +8,13 @@ The table below outlines which version of Spring Cloud maps to which version of 
 
 Table 1. Release train Spring Boot compatibility (see [here](https://github.com/spring-cloud/spring-cloud-release/wiki/Supported-Versions#supported-releases) for more detailed information).
 
-Spring Boot Versions
+Spring Boot Versions:
 https://docs.spring.io/spring-boot/appendix/dependency-versions/coordinates.html
 
-Adding Spring Cloud To An Existing Spring Boot Application
+Adding Spring Cloud To An Existing Spring Boot Application:
 https://spring.io/projects/spring-cloud
 
-Spring Cloud BOM vs Spring Boot BOM
+Spring Cloud BOM vs Spring Boot BOM:
 https://github.com/spring-cloud/spring-cloud-release/wiki/Supported-Versions#supported-releases
 
 
