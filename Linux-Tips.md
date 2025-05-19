@@ -11,8 +11,6 @@ The best tool for that would be:
 
 As netstat will often not find what is using the port...
 
-### Download file via SSH
-
-Gitbash:
+### Download file via SSH in GitBash
 
 pscp support-dev@ap-riskmart5d:/data01/logs/ripl/5d/ap-mars-server/* .
