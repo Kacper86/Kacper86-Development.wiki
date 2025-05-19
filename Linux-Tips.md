@@ -10,3 +10,8 @@ The best tool for that would be:
 `lsof -i :51005`
 
 As netstat will often not find what is using the port...
+
+### Download file via SSH
+
+Gitbash:
+pscp support-dev@ap-riskmart5d:/data01/logs/ripl/5d/ap-mars-server/* .
